@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur Smart City Waste Management Portal</title>
+    <meta name="description" content="Official portal for eco-friendly waste management, recycling, and smart city initiatives in Jaipur.">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Header & Responsive Navbar -->
+    <header class="main-header" id="header">
+        <div class="container navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Jaipur Smart City Logo" class="logo-img">
+                    <span class="logo-text">JaipurEco</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- Search Bar -->
+                <form class="search-form" id="nav-search-form" action="#" method="GET">
+                    <div class="search-input-group">
+                        <input type="search" name="q" id="search-input" class="search-input" placeholder="Search portal..." required>
+                        <button type="submit" class="search-btn" aria-label="Search">Search</button>
+                    </div>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <!-- Slider Container -->
+            <div class="slider-container" id="hero-slider">
+                <div class="slider-track" id="slider-track">
+                    <div class="slide active">
+                        <img src="images/hero1.jpg" alt="Clean Jaipur Streets" class="slide-img">
+                    </div>
+                    <div class="slide">
+                        <img src="images/hero2.jpg" alt="Smart Waste Bins in Pink City" class="slide-img">
+                    </div>
+                    <div class="slide">
+                        <img src="images/hero3.jpg" alt="Recycling Plant Operations" class="slide-img">
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="slider-prev" aria-label="Previous Slide">&lt;</button>
+                    <button class="slider-btn next-btn" id="slider-next" aria-label="Next Slide">&gt;</button>
+                </div>
+                
+                <!-- Slider Indicators -->
+                <div class="slider-indicators" id="slider-indicators">
+                    <button class="indicator active" aria-label="Slide 1"></button>
+                    <button class="indicator" aria-label="Slide 2"></button>
+                    <button class="indicator" aria-label="Slide 3"></button>
+                </div>
+            </div>
+
+            <!-- Hero Content Overlay -->
+            <div class="hero-content-overlay container">
+                <h1 class="hero-title">Keeping Jaipur Green & Clean</h1>
+                <p class="hero-subtitle">Join the smart waste management revolution. Together, we can build a sustainable, eco-friendly future for the Pink City.</p>
+                <div class="hero-actions">
+                    <a href="services.html" class="btn btn-primary">Request Pickup</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="stats-section section-padding" id="statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <img src="https://api.iconify.design/mdi/trash-can-outline.svg?color=%2316a34a"" alt="" aria-hidden="true" class="stat-icon">
+                        </div>
+                        <h3 class="stat-number" data-target="50000">0</h3>
+                        <p class="stat-label">Tons Waste Managed</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <img src="https://api.iconify.design/mdi/tree.svg?color=%2316a34a"" alt="" aria-hidden="true" class="stat-icon">
+                        </div>
+                        <h3 class="stat-number" data-target="15000">0</h3>
+                        <p class="stat-label">Trees Saved</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <img src="https://api.iconify.design/mdi/recycle.svg?color=%2316a34a" alt="" aria-hidden="true" class="stat-icon">
+                        </div>
+                        <h3 class="stat-number" data-target="75">0</h3><span class="stat-suffix">%</span>
+                        <p class="stat-label">Recycling Rate</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <img src="https://api.iconify.design/mdi/account-group.svg?color=%2316a34a" alt="" aria-hidden="true" class="stat-icon">
+                        </div>
+                        <h3 class="stat-number" data-target="120000">0</h3>
+                        <p class="stat-label">Active Citizens</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section class="about-preview-section section-padding bg-light" id="about-preview">
+            <div class="container about-preview-wrapper">
+                <div class="about-image-column">
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=800" alt="Jaipur Smart City Initiative Team" class="about-preview-img rounded-shadow">
+                </div>
+                <div class="about-text-column">
+                    <h2 class="section-title">About Our Mission</h2>
+                    <p class="section-description">The Jaipur Smart City Waste Management initiative is committed to transforming our urban landscape into a zero-waste, sustainable ecosystem. Leveraging smart technology and community participation, we optimize waste collection, maximize recycling, and minimize environmental impact.</p>
+                    <ul class="feature-list">
+                        <li class="feature-item">IoT Enabled Smart Bins</li>
+                        <li class="feature-item">GPS Tracked Collection Fleet</li>
+                        <li class="feature-item">Automated Segregation Plants</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-outline">Read Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section class="services-preview-section section-padding" id="services-preview">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Our Smart Services</h2>
+                    <p class="section-subtitle">Comprehensive waste management solutions for a cleaner Jaipur.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <article class="service-card">
+                        <img src="images/service1.jpg" alt="Household Waste Collection" class="service-img">
+                        <div class="service-content">
+                            <h3 class="service-title">Household Waste</h3>
+                            <p class="service-desc">Daily segregated waste collection directly from residential areas with real-time tracking.</p>
+                            <a href="services.html#household" class="service-link">Learn More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Service 2 -->
+                    <article class="service-card">
+                        <img src="images/service2.jpg" alt="Plastic Recycling" class="service-img">
+                        <div class="service-content">
+                            <h3 class="service-title">Plastic Recycling</h3>
+                            <p class="service-desc">Advanced processing facilities transforming single-use plastics into reusable materials.</p>
+                            <a href="services.html#plastic" class="service-link">Learn More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 3 -->
+                    <article class="service-card">
+                        <img src="images/service3.jpg" alt="E-Waste Disposal" class="service-img">
+                        <div class="service-content">
+                            <h3 class="service-title">E-Waste Disposal</h3>
+                            <p class="service-desc">Safe and certified disposal and recycling of electronic components and batteries.</p>
+                            <a href="services.html#ewaste" class="service-link">Learn More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 4 -->
+                    <article class="service-card">
+                        <img src="images/service4.jpg" alt="Organic Waste Composting" class="service-img">
+                        <div class="service-content">
+                            <h3 class="service-title">Organic Waste</h3>
+                            <p class="service-desc">Converting wet waste into nutrient-rich compost for city parks and agriculture.</p>
+                            <a href="services.html#organic" class="service-link">Learn More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 5 -->
+                    <article class="service-card">
+                        <img src="images/service5.jpg" alt="Smart Bin Monitoring" class="service-img">
+                        <div class="service-content">
+                            <h3 class="service-title">Smart Bin Monitoring</h3>
+                            <p class="service-desc">Sensor-equipped bins alerting our fleet when they reach optimal capacity.</p>
+                            <a href="services.html#smartbin" class="service-link">Learn More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 6 -->
+                    <article class="service-card">
+                        <img src="images/service6.jpg" alt="Special Doorstep Pickup" class="service-img">
+                        <div class="service-content">
+                            <h3 class="service-title">Doorstep Pickup</h3>
+                            <p class="service-desc">On-demand bulk waste collection for construction debris and large household items.</p>
+                            <a href="services.html#doorstep" class="service-link">Learn More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Preview Section -->
+        <section class="gallery-preview-section section-padding bg-light" id="gallery-preview">
+            <div class="container">
+                <div class="section-header flex-between">
+                    <h2 class="section-title">City Initiatives in Action</h2>
+                    <a href="gallery.html" class="btn btn-text">View Full Gallery &rarr;</a>
+                </div>
+                
+                <div class="gallery-grid-preview">
+                    <figure class="gallery-item">
+                        <img src="images/gallery1.jpg" alt="Community cleanup drive at Jal Mahal" class="gallery-img">
+                        <figcaption class="gallery-caption">Community Cleanup Drive</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/gallery2.jpg" alt="New automated waste sorting facility" class="gallery-img">
+                        <figcaption class="gallery-caption">Automated Sorting Facility</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/gallery3.jpg" alt="Awareness campaign in local schools" class="gallery-img">
+                        <figcaption class="gallery-caption">School Awareness Campaign</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Announcements Section -->
+        <section class="announcements-section section-padding" id="announcements">
+            <div class="container">
+                <h2 class="section-title text-center">Latest Announcements</h2>
+                <div class="announcements-list">
+                    <div class="announcement-card">
+                        <div class="announcement-date">Oct 15, 2023</div>
+                        <h3 class="announcement-title">New E-Waste Collection Drive</h3>
+                        <p class="announcement-excerpt">Join us this weekend at Central Park for a massive e-waste collection drive. Drop off your old electronics safely.</p>
+                    </div>
+                    <div class="announcement-card">
+                        <div class="announcement-date">Oct 02, 2023</div>
+                        <h3 class="announcement-title">Swachhata Hi Seva Campaign Results</h3>
+                        <p class="announcement-excerpt">Jaipur successfully cleared 500 tons of legacy waste during the fortnight-long cleanliness campaign.</p>
+                    </div>
+                    <div class="announcement-card">
+                        <div class="announcement-date">Sep 20, 2023</div>
+                        <h3 class="announcement-title">Smart Bins Installation Phase 2</h3>
+                        <p class="announcement-excerpt">1,200 new sensor-enabled smart bins have been deployed across the Walled City area to improve collection efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA Section -->
+        <section class="contact-cta-section section-padding bg-accent text-white" id="contact-cta">
+            <div class="container text-center">
+                <h2 class="cta-title">Have a Query or Want to Report an Issue?</h2>
+                <p class="cta-text">Our support team is available 24/7 to assist citizens of Jaipur.</p>
+                <a href="contact.html" class="btn btn-primary-light">Contact Us Now</a>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section section-padding" id="newsletter">
+            <div class="container newsletter-wrapper">
+                <div class="newsletter-content">
+                    <h2 class="newsletter-title">Stay Updated</h2>
+                    <p class="newsletter-desc">Subscribe to our newsletter for weekly tips on waste segregation, eco-friendly practices, and city announcements.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <label for="newsletter-email" class="visually-hidden">Email Address</label>
+                        <input type="email" id="newsletter-email" name="email" class="form-control" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <div class="form-message" id="newsletter-message"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer">
+        <div class="container footer-top">
+            <div class="footer-grid">
+                
+                <!-- Footer Branding -->
+                <div class="footer-col branding-col">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.png" alt="Jaipur Smart City Logo" class="footer-logo-img">
+                        <span>JaipurEco</span>
+                    </a>
+                    <p class="footer-desc">Empowering Jaipur with sustainable, smart, and efficient waste management solutions for a greener tomorrow.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Citizen Charter</a></li>
+                        <li><a href="#">RTI Information</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col contact-col">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <address class="footer-address">
+                        <p><strong>Address:</strong> Jaipur Smart City Ltd, Nagar Nigam Bhawan, Lal Kothi, Jaipur, Rajasthan 302015</p>
+                        <p><strong>Phone:</strong> <a href="tel:+911412222222">+91 141-222-2222</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@jaipureco.gov.in">info@jaipureco.gov.in</a></p>
+                    </address>
+                    
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <img src="images/https://api.iconify.design/mdi/facebook.svg" alt="">
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <img src="images/https://api.iconify.design/mdi/twitter.svg" alt="">
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <img src="images/icon-instagram.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p class="copyright">&copy; 2023 Jaipur Smart City Waste Management Portal. All Rights Reserved.</p>
+                <p class="credits">Designed for a Greener Jaipur</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Links -->
+    <script src="js/storage.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

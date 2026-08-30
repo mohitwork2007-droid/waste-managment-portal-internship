@@ -1,0 +1,307 @@
+/* ==========================================================================
+   Responsive Styles for Jaipur Smart City Waste Management Portal
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Large Devices / Laptops (max-width: 1199px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 1199px) {
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    .newsletter-wrapper {
+        padding: 3rem;
+        gap: 2rem;
+    }
+
+    .footer-grid {
+        gap: 2rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Medium Devices / Tablets (max-width: 991px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 991px) {
+    /* Navigation & Header */
+    .mobile-menu-btn {
+        display: block;
+        z-index: 1001;
+    }
+
+    .mobile-menu-btn.active .hamburger-line:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+        background-color: var(--jaipur-pink);
+    }
+
+    .mobile-menu-btn.active .hamburger-line:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-menu-btn.active .hamburger-line:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+        background-color: var(--jaipur-pink);
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 80px; /* Header height */
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background-color: var(--white);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem;
+        gap: 2rem;
+        transition: left var(--transition-normal);
+        overflow-y: auto;
+        box-shadow: inset var(--shadow-sm);
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+    }
+
+    .nav-link {
+        display: block;
+        width: 100%;
+        padding: 1rem 0;
+        font-size: 1.1rem;
+        border-bottom: 1px solid var(--gray);
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+    .search-form {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .search-input-group {
+        width: 100%;
+    }
+
+    .search-input {
+        width: 100%;
+        flex: 1;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    /* Grids & Layouts */
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-preview-wrapper {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-image-column {
+        order: -1;
+        margin-bottom: 2rem;
+    }
+    
+    .about-image-column::before {
+        top: 10px;
+        left: 10px;
+        width: calc(100% - 20px);
+        height: calc(100% - 20px);
+    }
+
+    .feature-list {
+        text-align: left;
+        display: inline-block;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid-preview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .announcements-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .newsletter-wrapper {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Small Devices / Mobile Phones (max-width: 767px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 767px) {
+    /* Base Typography & Spacing */
+    .section-padding {
+        padding: 4rem 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .slider-controls {
+        padding: 0 1rem;
+    }
+
+    /* Grids to Single Column */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid-preview {
+        grid-template-columns: 1fr;
+    }
+
+    .announcements-list {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    /* Flexbox Overrides for Stacking */
+    .gallery-preview-section .flex-between {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .footer-bottom .flex-between {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    /* Contact CTA */
+    .cta-title {
+        font-size: 2rem;
+    }
+    
+    .cta-text {
+        font-size: 1.1rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Extra Small Devices / Small Mobile Phones (max-width: 575px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 575px) {
+    /* Header & Navigation */
+    .navbar {
+        height: 70px;
+    }
+
+    .nav-links {
+        top: 70px;
+        height: calc(100vh - 70px);
+    }
+
+    .logo-img {
+        height: 35px;
+    }
+
+    .logo-text {
+        font-size: 1.25rem;
+    }
+
+    /* Base Typography & Spacing */
+    .section-padding {
+        padding: 3rem 0;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 1.85rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    /* Statistics Grid */
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Cards Adjustment */
+    .newsletter-wrapper {
+        padding: 2rem 1.5rem;
+    }
+
+    .newsletter-form .form-group {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .form-control {
+        width: 100%;
+    }
+
+    /* Full Width Buttons */
+    .btn {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-actions {
+        max-width: 100%;
+    }
+
+    /* Contact CTA */
+    .cta-title {
+        font-size: 1.75rem;
+    }
+}

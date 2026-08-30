@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Jaipur Smart City Waste Management Portal</title>
+    <meta name="description" content="View the gallery of our waste management initiatives, community drives, and smart city infrastructure in Jaipur.">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Header & Responsive Navbar -->
+    <header class="main-header" id="header">
+        <div class="container navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Jaipur Smart City Logo" class="logo-img">
+                    <span class="logo-text">JaipurEco</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- Search Bar -->
+                <form class="search-form" id="nav-search-form" action="#" method="GET">
+                    <div class="search-input-group">
+                        <input type="search" name="q" id="search-input" class="search-input" placeholder="Search portal..." required>
+                        <button type="submit" class="search-btn" aria-label="Search">Search</button>
+                    </div>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page Header -->
+        <section class="contact-cta-section section-padding bg-accent text-white text-center" id="gallery-header">
+            <div class="container hero-content-overlay">
+                <h1 class="hero-title">Initiatives in Action</h1>
+                <p class="hero-subtitle">A visual journey through Jaipur's transformation into a sustainable, eco-friendly smart city.</p>
+            </div>
+        </section>
+
+        <!-- Main Gallery Section -->
+        <section class="gallery-section section-padding" id="main-gallery">
+            <div class="container">
+                <div class="section-header text-center" style="margin-bottom: 3rem;">
+                    <h2 class="section-title">Our City. Our Pride.</h2>
+                    <p class="section-subtitle">Glimpses of daily operations, community involvement, and modern infrastructure.</p>
+                </div>
+                
+                <!-- Reusing the gallery-grid-preview classes from style.css for consistent 3-column layout -->
+                <div class="gallery-grid-preview" style="margin-bottom: 2rem;">
+                    <!-- Gallery Item 1 -->
+                    <figure class="gallery-item">
+                        <img src="images/gallery1.jpg" alt="Community cleanup drive at Jal Mahal" class="gallery-img">
+                        <figcaption class="gallery-caption">Community Cleanup Drive</figcaption>
+                    </figure>
+                    
+                    <!-- Gallery Item 2 -->
+                    <figure class="gallery-item">
+                        <img src="images/gallery2.jpg" alt="New automated waste sorting facility" class="gallery-img">
+                        <figcaption class="gallery-caption">Automated Sorting Facility</figcaption>
+                    </figure>
+                    
+                    <!-- Gallery Item 3 -->
+                    <figure class="gallery-item">
+                        <img src="images/gallery3.jpg" alt="Awareness campaign in local schools" class="gallery-img">
+                        <figcaption class="gallery-caption">School Awareness Campaign</figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 4 -->
+                    <figure class="gallery-item">
+                        <img src="images/gallery4.jpg" alt="E-Waste collection camp in the city" class="gallery-img">
+                        <figcaption class="gallery-caption">E-Waste Collection Camp</figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 5 -->
+                    <figure class="gallery-item">
+                        <img src="images/gallery5.jpg" alt="Installation of solar-powered smart bins" class="gallery-img">
+                        <figcaption class="gallery-caption">Smart Bin Installation</figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 6 -->
+                    <figure class="gallery-item">
+                        <img src="images/gallery6.jpg" alt="Door-to-door green waste collection" class="gallery-img">
+                        <figcaption class="gallery-caption">Green Fleet Operations</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section class="contact-cta-section section-padding bg-light" id="gallery-cta" style="background-image: none;">
+            <div class="container text-center">
+                <h2 class="section-title">Want to contribute to a greener Jaipur?</h2>
+                <p class="section-subtitle" style="margin-top: 1rem;">Join our volunteer programs or schedule a waste pickup today.</p>
+                <div class="hero-actions" style="justify-content: center; margin-top: 2rem;">
+                    <a href="services.html" class="btn btn-primary">Schedule Pickup</a>
+                    <a href="contact.html" class="btn btn-outline">Join as Volunteer</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section section-padding" id="newsletter">
+            <div class="container newsletter-wrapper">
+                <div class="newsletter-content">
+                    <h2 class="newsletter-title">Stay Updated</h2>
+                    <p class="newsletter-desc">Subscribe to our newsletter for weekly tips on waste segregation, eco-friendly practices, and city announcements.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <label for="newsletter-email" class="visually-hidden">Email Address</label>
+                        <input type="email" id="newsletter-email" name="email" class="form-control" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <div class="form-message" id="newsletter-message"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer">
+        <div class="container footer-top">
+            <div class="footer-grid">
+                
+                <!-- Footer Branding -->
+                <div class="footer-col branding-col">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.png" alt="Jaipur Smart City Logo" class="footer-logo-img">
+                        <span>JaipurEco</span>
+                    </a>
+                    <p class="footer-desc">Empowering Jaipur with sustainable, smart, and efficient waste management solutions for a greener tomorrow.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Citizen Charter</a></li>
+                        <li><a href="#">RTI Information</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col contact-col">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <address class="footer-address">
+                        <p><strong>Address:</strong> Jaipur Smart City Ltd, Nagar Nigam Bhawan, Lal Kothi, Jaipur, Rajasthan 302015</p>
+                        <p><strong>Phone:</strong> <a href="tel:+911412222222">+91 141-222-2222</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@jaipureco.gov.in">info@jaipureco.gov.in</a></p>
+                    </address>
+                    
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <img src="images/https://api.iconify.design/mdi/facebook.svg" alt="">
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <img src="images/https://api.iconify.design/mdi/twitter.svg" alt="">
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <img src="images/icon-instagram.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p class="copyright">&copy; 2023 Jaipur Smart City Waste Management Portal. All Rights Reserved.</p>
+                <p class="credits">Designed for a Greener Jaipur</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Links -->
+    <script src="js/storage.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
